@@ -9,11 +9,6 @@ function SobreNosotros() {
         dirigimos a un público específico que incluye estudiantes, profesores y
         vecinos de la comunidad local.
       </p>
-      <p>
-        El servicio principal a destacar son las impresiones y copias, debido a
-        la alta demanda estudiantil. También contamos con recepción de pedidos y
-        archivos PDF mediante WhatsApp para agilizar la entrega en mostrador.
-      </p>
     </section>
   );
 }

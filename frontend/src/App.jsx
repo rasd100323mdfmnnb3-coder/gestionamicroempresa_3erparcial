@@ -4,6 +4,7 @@ import Inicio from "./components/Inicio";
 import SobreNosotros from "./components/SobreNosotros";
 import MisionVision from "./components/MisionVision";
 import Footer from "./components/Footer";
+import Productos from "./components/Productos";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Inicio />
         <SobreNosotros />
         <MisionVision />
+        <Productos />
 
       </main>
 
