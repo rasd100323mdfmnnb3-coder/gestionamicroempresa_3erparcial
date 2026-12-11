@@ -6,6 +6,7 @@ import MisionVision from "./components/MisionVision";
 import Footer from "./components/Footer";
 import Productos from "./components/Productos";
 import Galeria from "./components/Galeria";
+import Testimonios from "./components/Testimonios";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <MisionVision />
         <Productos />
         <Galeria />
+        <Testimonios />
       </main>
 
       <Footer />
