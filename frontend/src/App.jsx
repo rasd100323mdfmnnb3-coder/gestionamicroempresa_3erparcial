@@ -7,6 +7,7 @@ import Footer from "./components/Footer";
 import Productos from "./components/Productos";
 import Galeria from "./components/Galeria";
 import Testimonios from "./components/Testimonios";
+import Contacto from "./components/Contacto";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Productos />
         <Galeria />
         <Testimonios />
+        <Contacto />
       </main>
 
       <Footer />
